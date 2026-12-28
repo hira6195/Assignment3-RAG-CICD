@@ -24,18 +24,31 @@ This project is extended with Git/GitHub version control, automated testing, and
 ```text
 Assignment3-RAG-CICD/
 │
-├── documents/                 # Knowledge base documents
-├── src/                       # RAG and local LLM implementation
-├── tests/                     # Automated test cases
-├── .github/workflows/         # GitHub Actions workflows
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+│
+├── documents/                  # Knowledge base text documents
+│
+├── src/                        # RAG application source code
+│   ├── __init__.py
+│   ├── rag.py
+│   └── local_llm.py
+│
+├── tests/                      # Automated test cases
+│   ├── __init__.py
+│   ├── test_rag.py
+│   └── test_local_llm.py
+│
 ├── .gitignore
 ├── README.md
+├── requirements.txt
 ├── pyproject.toml
 ├── evaluate.py
 ├── evaluation_questions.json
 ├── evaluation_results.json
-├── ai_log.md
-└── Dockerfile
+├── make_report.py
+└── ai_log.md
 ```
 
 ## Requirements
@@ -62,7 +75,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-Install testing and code quality tools:
+Install project dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -85,6 +98,7 @@ python -m pytest tests/ --cov=src --cov-report=term-missing --import-mode=import
 ```
 
 **Current test results:**
+
 - 35 tests passed.
 - 100% overall code coverage.
 - All tests run offline without paid API access.
@@ -109,7 +123,7 @@ GitHub Actions is used to automate:
 
 ## Continuous Delivery (CD)
 
-The CD pipeline will use Docker and GitHub Container Registry (GHCR) to:
+The planned CD pipeline uses Docker and GitHub Container Registry (GHCR) to:
 
 - Build a Docker image.
 - Publish the image using the commit SHA as its tag.
