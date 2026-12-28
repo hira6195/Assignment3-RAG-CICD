@@ -1,0 +1,16 @@
+# Software Testing
+
+Software Testing is the process of checking software to find errors and verify that it works as expected.
+
+Testing helps improve software quality, reliability, and performance.
+
+There are different types of software testing:
+
+1. Unit Testing: Tests individual functions or components.
+2. Integration Testing: Checks whether different components work together.
+3. System Testing: Tests the complete application.
+4. Acceptance Testing: Checks whether the software meets user requirements.
+
+Automated testing tools such as Pytest help developers run tests quickly and repeatedly.
+
+Good software testing helps detect bugs before software is delivered to users.

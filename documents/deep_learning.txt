@@ -1,0 +1,11 @@
+# Deep Learning
+
+Deep Learning is a part of Machine Learning that uses artificial neural networks to learn complex patterns from large amounts of data.
+
+These neural networks are inspired by the structure of the human brain. They contain layers of connected nodes that process information.
+
+Deep Learning is commonly used in image recognition, speech recognition, natural language processing, and self-driving technology.
+
+For example, a face recognition system uses Deep Learning to identify faces in images. Voice assistants also use it to understand spoken commands.
+
+Deep Learning usually requires large datasets and powerful computing resources.

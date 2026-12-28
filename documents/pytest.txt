@@ -1,0 +1,13 @@
+# Pytest
+
+Pytest is a popular Python testing framework used to write and run automated tests.
+
+It allows developers to test functions and check whether the actual results match the expected results.
+
+Test functions usually start with the word test_. The assert statement is used to verify conditions.
+
+For example, assert add(2, 3) == 5 checks whether a function returns the correct result.
+
+Pytest provides useful features such as test discovery, fixtures, parameterized tests, and detailed failure reports.
+
+It can also work with pytest-cov to measure code coverage and identify which parts of the code are tested.

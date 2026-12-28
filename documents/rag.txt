@@ -1,0 +1,11 @@
+# Retrieval Augmented Generation
+
+Retrieval Augmented Generation (RAG) is an AI technique that combines information retrieval with text generation.
+
+A RAG system first searches a collection of documents to find information related to a user's question. It then sends the retrieved information to a language model to generate an answer.
+
+The main steps of RAG are document loading, text chunking, embedding generation, retrieval, prompt creation, and answer generation.
+
+RAG helps language models provide answers based on specific documents instead of relying only on their existing knowledge.
+
+It is useful for document question-answering systems, educational assistants, and customer support applications.

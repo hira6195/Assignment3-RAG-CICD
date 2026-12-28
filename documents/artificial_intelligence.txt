@@ -1,0 +1,9 @@
+# Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science that enables machines to perform tasks that normally require human intelligence. These tasks include learning, problem-solving, understanding language, and recognizing images.
+
+AI is used in many areas, including healthcare, education, transportation, and customer service. For example, virtual assistants answer questions, recommendation systems suggest content, and medical AI systems help analyze medical images.
+
+There are different types of AI systems. Narrow AI is designed to perform specific tasks, while General AI refers to a theoretical system that could perform a wide range of intellectual tasks.
+
+Machine learning and deep learning are important areas of AI. They allow computer systems to learn patterns from data and improve their performance.

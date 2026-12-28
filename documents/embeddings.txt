@@ -1,0 +1,11 @@
+# Text Embeddings
+
+Text embeddings are numerical representations of words, sentences, or documents. They convert text into vectors containing numbers.
+
+Embeddings help computers understand the meaning and relationships between different pieces of text.
+
+Texts with similar meanings usually have embeddings that are close to each other in vector space.
+
+In RAG systems, embeddings are used to find relevant document chunks for a user's question.
+
+Cosine similarity is commonly used to compare two embedding vectors and measure how similar their meanings are.

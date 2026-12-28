@@ -1,0 +1,13 @@
+# Mutation Testing
+
+Mutation Testing is a software testing technique used to evaluate the quality of a test suite.
+
+It works by making small changes to the original source code. These changes are called mutations.
+
+For example, a greater-than operator (>) may be changed to a less-than operator (<).
+
+A good test suite should detect these changes and cause the relevant tests to fail.
+
+A killed mutant is a changed version of the code detected by tests. A surviving mutant is a changed version that was not detected.
+
+Mutation score measures the effectiveness of tests and is calculated by dividing killed mutants by the total non-equivalent mutants and multiplying by 100.

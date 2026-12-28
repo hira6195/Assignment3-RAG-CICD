@@ -1,0 +1,11 @@
+# Cosine Similarity
+
+Cosine Similarity is a mathematical method used to measure the similarity between two vectors.
+
+It calculates the cosine of the angle between two vectors. Its value usually ranges from -1 to 1.
+
+A value close to 1 indicates that two vectors point in a similar direction. A value close to 0 indicates that they are unrelated in direction.
+
+Cosine Similarity is widely used in text analysis, search engines, recommendation systems, and Retrieval Augmented Generation.
+
+In a RAG system, it compares the query embedding with document chunk embeddings to find relevant information.

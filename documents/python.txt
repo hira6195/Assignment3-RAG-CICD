@@ -1,0 +1,11 @@
+# Python Programming
+
+Python is a high-level, interpreted programming language known for its simple and readable syntax.
+
+It is used in web development, automation, data science, Artificial Intelligence, and Machine Learning.
+
+Python supports different programming concepts, including variables, loops, functions, lists, dictionaries, and classes.
+
+Python provides many built-in libraries that make programming easier. NumPy is used for numerical calculations, while Pandas is used for data analysis.
+
+Python is also popular for developing RAG applications because it provides tools for document processing, embeddings, and AI models.
