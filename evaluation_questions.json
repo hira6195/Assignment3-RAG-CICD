@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answerable": true,
+    "expected_source": "artificial_intelligence.txt"
+  },
+  {
+    "question": "What is the difference between Narrow AI and General AI?",
+    "answerable": true,
+    "expected_source": "artificial_intelligence.txt"
+  },
+  {
+    "question": "What does Cosine Similarity measure?",
+    "answerable": true,
+    "expected_source": "cosine_similarity.txt"
+  },
+  {
+    "question": "What does a cosine similarity value close to 1 indicate?",
+    "answerable": true,
+    "expected_source": "cosine_similarity.txt"
+  },
+  {
+    "question": "What are text embeddings?",
+    "answerable": true,
+    "expected_source": "embeddings.txt"
+  },
+  {
+    "question": "How are embeddings used in RAG systems?",
+    "answerable": true,
+    "expected_source": "embeddings.txt"
+  },
+  {
+    "question": "What is supervised learning?",
+    "answerable": true,
+    "expected_source": "machine_learning.txt"
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answerable": true,
+    "expected_source": "deep_learning.txt"
+  },
+  {
+    "question": "What are the main steps of a RAG system?",
+    "answerable": true,
+    "expected_source": "rag.txt"
+  },
+  {
+    "question": "What is Pytest used for?",
+    "answerable": true,
+    "expected_source": "pytest.txt"
+  },
+  {
+    "question": "What is mutation testing?",
+    "answerable": true,
+    "expected_source": "mutation_testing.txt"
+  },
+  {
+    "question": "What is the purpose of unit testing?",
+    "answerable": true,
+    "expected_source": "software_testing.txt"
+  },
+  {
+    "question": "Who invented the Java programming language?",
+    "answerable": false,
+    "expected_source": null
+  },
+  {
+    "question": "What is the capital city of Japan?",
+    "answerable": false,
+    "expected_source": null
+  },
+  {
+    "question": "What is the chemical formula of water?",
+    "answerable": false,
+    "expected_source": null
+  }
+]
