@@ -1,0 +1,13 @@
+venv/
+linux_venv/
+__pycache__/
+.pytest_cache/
+.mutmut-cache/
+.coverage
+htmlcov/
+*.pyc
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.env
