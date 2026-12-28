@@ -65,7 +65,7 @@ venv\Scripts\activate
 Install testing and code quality tools:
 
 ```bash
-python -m pip install pytest pytest-cov ruff
+python -m pip install -r requirements.txt
 ```
 
 ## Running Tests
