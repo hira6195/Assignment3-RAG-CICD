@@ -1,5 +1,7 @@
 # RAG System – Assignment 3
 
+[![CI Pipeline](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml)
+
 ## Project Overview
 
 This project is a Python-based Retrieval-Augmented Generation (RAG) system. It retrieves relevant information from local documents and uses the retrieved context to generate answers.
@@ -104,8 +106,6 @@ GitHub Actions is used to automate:
 - Measuring test coverage.
 - Testing on multiple Python versions.
 - Saving coverage reports as workflow artifacts.
-
-A CI status badge will be displayed here once the workflow is configured.
 
 ## Continuous Delivery (CD)
 
