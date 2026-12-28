@@ -105,7 +105,7 @@ GitHub Actions is used to automate:
 - Testing on multiple Python versions.
 - Saving coverage reports as workflow artifacts.
 
-A CI status badge will be displayed here once the workflow is configured.
+[![CI Pipeline](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml/badge.svg)](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml)
 
 ## Continuous Delivery (CD)
 
