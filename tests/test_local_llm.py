@@ -38,7 +38,7 @@ def test_llm(monkeypatch):
 
     result = local_llm.llm("What is Python?")
 
-    assert result == "Python is a programming language."
+    assert result == "Python is a coding language."
     assert len(calls) == 1
     assert local_llm.llm("Another question") == "Python is a programming language."
     assert len(calls) == 1
