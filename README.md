@@ -3,8 +3,7 @@
 [![CI Pipeline](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hira6195/Assignment3-RAG-CICD/actions/workflows/ci.yml)
 
 ## Project Overview
-
-This project is a Python-based Retrieval-Augmented Generation (RAG) system. It retrieves relevant information from local documents and uses the retrieved context to generate answers.
+This project uses Retrieval-Augmented Generation (RAG) technology to search local documents and provide relevant answers based on retrieved information.
 
 This project is extended with Git/GitHub version control, automated testing, and CI/CD pipeline development using GitHub Actions.
 
