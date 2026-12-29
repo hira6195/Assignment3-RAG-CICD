@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project is an intelligent Python-based RAG application that retrieves relevant information from local documents and generates context-based answers.
+This project is an intelligent Python-based Retrieval-Augmented Generation (RAG) application that retrieves relevant information from local documents and generates context-based answers using the retrieved information.
 
 This project is extended with Git/GitHub version control, automated testing, and CI/CD pipeline development using GitHub Actions.
 
