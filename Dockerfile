@@ -6,9 +6,9 @@ WORKDIR /app
 
 ENV PYTHONUNBUFFERED=1
 
-COPY --chown=app:app src/ ./src/
-COPY --chown=app:app documents/ ./documents/
-COPY --chown=app:app smoke_test.py ./
+COPY src/ ./src/
+COPY documents/ ./documents/
+COPY smoke_test.py ./
 
 USER app
 
