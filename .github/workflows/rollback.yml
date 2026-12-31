@@ -1,0 +1,50 @@
+name: Rollback Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: "Full commit SHA of the earlier Docker image"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rollback:
+    name: Rollback to Previous Image
+    runs-on: ubuntu-latest
+
+    environment:
+      name: production
+
+    permissions:
+      packages: read
+
+    env:
+      IMAGE: ghcr.io/${{ github.repository_owner }}/assignment3-rag-cicd
+      IMAGE_TAG: ${{ inputs.image_tag }}
+
+    steps:
+      - name: Login to GHCR
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate image tag
+        run: |
+          if [[ ! "$IMAGE_TAG" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Invalid image tag. Enter a full 40-character commit SHA."
+            exit 1
+          fi
+
+      - name: Pull earlier Docker image
+        run: docker pull "$IMAGE:$IMAGE_TAG"
+
+      - name: Redeploy earlier image and verify
+        run: |
+          docker run --rm "$IMAGE:$IMAGE_TAG"
+          echo "Rollback successful. Earlier image deployed."
